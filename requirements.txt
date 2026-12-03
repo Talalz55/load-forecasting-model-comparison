@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.2
+scikit-learn>=1.2
+matplotlib>=3.7
+jupyterlab
+# tensorflow  # optional, only for the Keras cross-check at the end
